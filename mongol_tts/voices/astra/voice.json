@@ -1,0 +1,15 @@
+{
+  "label": "Астра",
+  "engine": "oron",
+  "adapter": "adapter.safetensors",
+  "refs": {
+    "narration": "narration",
+    "question": "question",
+    "dialogue": "dialogue"
+  },
+  "params": {
+    "steps": 32,
+    "speed": 1.1
+  },
+  "credit": "OronTTS (Battseren Badral), CC BY 4.0"
+}
